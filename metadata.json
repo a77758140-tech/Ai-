@@ -1,0 +1,6 @@
+{
+  "name": "Nuha AI",
+  "description": "تطبيق ذكاء اصطناعي للمحادثة الذكية، تحليل الصور، الصياغة، والبرمجة باللغة العربية.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
